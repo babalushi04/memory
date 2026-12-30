@@ -1,0 +1,27 @@
+{
+  "name": "memory",
+  "version": "1.0.0",
+  "description": "Memory-Spiel mit TypeScript und SCSS",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/babalushi04/memory.git"
+  },
+  "keywords": [],
+  "author": "Virxhin Bytyqi",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/babalushi04/memory/issues"
+  },
+  "homepage": "https://github.com/babalushi04/memory#readme",
+  "devDependencies": {
+    "sass": "^1.109.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
