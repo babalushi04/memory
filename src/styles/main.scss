@@ -1,8 +1,21 @@
-$color-dark: #303030;
+$color-dark: #303131;
 $color-light: #ffffff;
+$color-yellow: #f0ea6e;
+
+
 
 body {
   margin: 0;
   background-color: $color-dark;
   color: $color-light;
 }
+
+.play-button {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  background-color: $color-yellow;
+  color: $color-dark;
+}
+
